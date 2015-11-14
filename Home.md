@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
 	<title>Página de Àngela</title>
@@ -12,13 +13,13 @@
 <body>
 	<header>
 		<h1>
-			<a href="index.html">
-				<img class="fade" src="img/bextlan-logo.jpg" width="50" />
+			<a href="index1.html">
+				<img class="fade" src="img/bextlan-logo.jpg" width="400" />
 			</a>		
 		</h1>
 		<nav>
 			<ul>
-				<li><a href="index.html">Inicio</a></li>	
+				<li><a href="index1.html">Inicio</a></li>	
 				<li><a href="acerca.html">Acerca</a></li>	
 				<li><a href="servicios.html">Servicios</a></li>	
 				<li><a href="trabajos.html">Trabajos</a></li>	
@@ -68,8 +69,8 @@ article,figcaption,figure,footer,header,hgroup,nav,section{
 
 body {
 	
-	background: #212121 url(../img/fondo.jpg);
-	color:#F00;
+	background: url(../img/fondo.jpg);
+	color:#FFF;
 	font-family: arial,helvetica, verdana;
 	font-size: 1em;
 	
@@ -88,7 +89,7 @@ a:hover{
 figcaption{
 	font-size: 0.85em;
 	padding: 0,25em;
-	text-align: center;
+	text-align:center;
 }
 
 img, video{
@@ -96,13 +97,14 @@ img, video{
 }
 
 header, section#contenido, footer{
-	background: #FFF url(../img/fondo-interno.jpg);
+	background: url(../img/fondo-interno.jpg);
 	margin: 0 auto;
 	max-width: 90%;
 	text-align: center;
 }
 
 header h1, nav{
+
 	display:inline-block;
 	max-width=100%;
 	vertical-align: middle;
@@ -124,7 +126,128 @@ nav a{
 	border-radius: 0.25em;
 	color: #f60;
 	display: block;
-	font-family: arial,helvetica;
+	font-family: calibri,arial,helvetica;
 	font-size: 1.0em;
-	padding: 0.2em;
+	padding: 0.1em;
+	-ms-transition: all 0.5s ease-in;
+	-moz-transition: all 0.5s ease-in;
+	-o-transition: all 0.5s ease-in;
+	-webkit-transition: all 0.5s ease-in;
+	transition: all 0.5s ease-in;
+}
+
+nav a:hover{
+	background: #212121;
+	border: 0.1em dashed #f60;
+	border-radius: 0 0.5em 0 0.5em;
+	color:#AAA;
+	-ms-transition: all 0.5s ease-out;
+	-moz-transition: all 0.5s ease-out;
+	-o-transition: all 0.5s ease-out;
+	-webkit-transition: all 0.5s ease-out;
+	transition: all 0.5s ease-out;
+}
+
+section#principal, aside{
+	background: #1e6381;
+	border-radius: 0.5em;
+	display: inline-block;
+	margin: 0 auto;	
+	max-width: 100%;
+	padding: 0,25em;
+	vertical-align: top;
+	width: 65%;
+}
+
+article#galeria-inicio{
+	border-radius: 0.5em;
+	margin: 0.5em;
+	padding: 0.5em;
+	text-align: left;
+	width: 955;
+}
+
+aside{
+	width: 30%;
+}
+
+aside img{
+	border-radius: 0.5em;
+}
+
+footer{
+	color: #000;
+	font-size: 0.85em;
+	padding: 0.75em 0
+	}
+
+.fade{
+	-ms-transition: all 0.5s ease-in;
+	-moz-transition: all 0.5s ease-in;
+	-o-transition: all 0.5s ease-in;
+	-webkit-transition: all 0.5s ease-in;
+	transition: all 0.5s ease-in;
+	opacity: 1;
+	filter: alpha(opacity=10);
+}
+
+.fade:over{
+	-ms-transition: all 0.5s ease-out;
+	-moz-transition: all 0.5s ease-out;
+	-o-transition: all 0.5s ease-out;
+	-webkit-transition: all 0.5s ease-out;
+	transition: all 0.5s ease-out;
+	opacity: 0.2;
+	filter: alpha(opacity=0.7);
+}
+@media(min-width: 1081px){
+	header h1{
+		text-align: left;
+		width:35%;
+	}
+
+	nav{
+		text-align: right;
+		width:60%;
+	}
+}
+
+@media(max-width: 1080px){
+	nav li{
+		font-style: 1.3em;
+	}
+
+	article#galeria-inicio{
+		width:90%;
+	}
+
+@media(max-width: 800px){
+	nav li{
+		font-style: 0.95em;
+	}
+
+	article#galeria-inicio{
+		width:88%;
+	}
+
+@media(max-width: 600px){
+	nav li{
+		display: inline-block;
+		margin: 0px;
+		width: 98%;
+	}
+
+	section#principal{
+		margin-bottom: 0.2em;
+	}
+
+	section#principal, aside{
+		display: block;
+		width:95%;
+	}
+
+
+	aside{
+		width:20%;
+	}
 }
