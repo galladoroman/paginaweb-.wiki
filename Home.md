@@ -50,6 +50,8 @@ CSS
 
 
 
+
+
 *{
 	border:0;
 	margin:0;
@@ -62,9 +64,16 @@ article,figcaption,figure,footer,header,hgroup,nav,section{
 
 
 @font-face {
-	font-family: arial,helvetica;
-	font-weight: normal;
-	font-style: normal
+	    font-family: "pecitamedium";
+    src: url("../fonts/pecita-webfont.eot");
+    src: url("../fonts/pecita-webfont.eot?#iefix") format("embedded-opentype"),
+         url("../fonts/pecita-webfont.woff2") format("woff2"),
+         url("../fonts/pecita-webfont.woff") format("woff"),
+         url("../fonts/pecita-webfont.ttf") format("truetype"),
+         url("../fonts/pecita-webfont.svg#pecitamedium") format("svg");
+    font-weight: normal;
+    font-style: normal;
+
 }
 
 body {
@@ -126,7 +135,7 @@ nav a{
 	border-radius: 0.25em;
 	color: #f60;
 	display: block;
-	font-family: calibri,arial,helvetica;
+	font-family: "pecitamedium","calibri",arial,helvetica;
 	font-size: 1.0em;
 	padding: 0.1em;
 	-ms-transition: all 0.5s ease-in;
